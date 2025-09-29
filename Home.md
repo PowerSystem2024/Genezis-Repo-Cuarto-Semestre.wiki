@@ -1,4 +1,4 @@
-# ¡Bienvenida a la Wiki del Grupo Genezis!
+# ¡Bienvenido a la Wiki del Grupo Genezis!
 
 Este espacio está dedicado a la documentación detallada de nuestro proyecto del cuarto semestre. Mientras que el [README principal](https://github.com/PowerSystem2024/Genezis-Repo-Cuarto-Semestre) ofrece una vista general, aquí encontrarás guías, tutoriales y notas más específicas.
 
